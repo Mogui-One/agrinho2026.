@@ -1,1 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoFarm Clicker</title>
 
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- ESQUERDA -->
+    <section class="left-panel">
+
+      <h1>🌱 EcoFarm</h1>
+
+      <p class="subtitulo">
+        Produza alimentos sem destruir o planeta
+      </p>
+
+      <div class="fazenda-area">
+
+        <div id="fazendaBtn" class="fazenda-btn">
+          🚜
+        </div>
+
+      </div>
+
+      <h2 id="alimentosTexto">0 alimentos</h2>
+
+      <p id="porSegundoTexto">0 por segundo</p>
+
+      <div class="status-area">
+
+        <div class="status-card">
+          💧 Água:
+          <span id="aguaTexto">100%</span>
+        </div>
+
+        <div class="status-card">
+          🌿 Natureza:
+          <span id="naturezaTexto">100%</span>
+        </div>
+
+        <div class="status-card">
+          🌎 Sustentabilidade:
+          <span id="sustentabilidadeTexto">100%</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- DIREITA -->
+    <section class="right-panel">
+
+      <h2>🛒 Melhorias</h2>
+
+      <div class="loja">
+
+        <button onclick="comprarPlantacao()">
+          🌾 Plantação Automática
+          <br><br>
+          +1 alimento/s
+          <br>
+          Custo: <span id="custoPlantacao">20</span>
+        </button>
+
+        <button onclick="comprarIrrigacao()">
+          💧 Irrigação Sustentável
+          <br><br>
+          +3 alimento/s
+          <br>
+          Custo: <span id="custoIrrigacao">60</span>
+        </button>
+
+        <button onclick="comprarDrone()">
+          🚁 Drone Agrícola
+          <br><br>
+          +8 alimento/s
+          <br>
+          Custo: <span id="custoDrone">150</span>
+        </button>
+
+        <button onclick="comprarEnergiaSolar()">
+          ☀️ Energia Solar
+          <br><br>
+          +Natureza
+          <br>
+          Custo: <span id="custoSolar">120</span>
+        </button>
+
+        <button onclick="comprarFertilizante()">
+          🧪 Fertilizante Químico
+          <br><br>
+          +15 alimento/s
+          <br>
+          -Natureza
+          <br>
+          Custo: <span id="custoFertilizante">300</span>
+        </button>
+
+      </div>
+
+      <div class="eventos">
+
+        <h3>📢 Eventos</h3>
+
+        <p id="eventoTexto">
+          Bem-vindo à EcoFarm.
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
